@@ -44,7 +44,7 @@ UNO Qは、App Labで初期設定（ボードの名前やWi-Fiなど）を済ま
 ## クイックスタート
 
 ```bash
-git clone https://github.com/<your-account>/unoq-claude-bridge.git
+git clone https://github.com/hama-jp/unoq-claude-bridge.git
 ```
 
 ```bash
