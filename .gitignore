@@ -1,6 +1,9 @@
 # Working notes (design and task lists)
 .tmp/
 
+# Claude Code personal settings (permission approvals etc.)
+.claude/settings.local.json
+
 # Python
 __pycache__/
 .venv/
