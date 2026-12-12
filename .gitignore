@@ -1,0 +1,9 @@
+# Working notes (design and task lists)
+.tmp/
+
+# Python
+__pycache__/
+.venv/
+
+# macOS
+.DS_Store

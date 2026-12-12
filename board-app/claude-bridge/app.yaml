@@ -1,0 +1,4 @@
+name: Claude Bridge
+description: MCP server that lets Claude Code drive the LED matrix, RGB LEDs and read sensors.
+ports:
+  - 7100
