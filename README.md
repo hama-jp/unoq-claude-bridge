@@ -2,6 +2,10 @@
 
 **Claude Codeに話しかけるだけで、Arduino UNO QのLEDが光り、センサーの値が読める。**
 
+<p align="center">
+  <img src="docs/images/hello-matrix.jpg" alt="Claude Codeからの指示でUNO QのLEDマトリクスに「HI」と表示している様子" width="600">
+</p>
+
 UNO QのLinux側でMCPサーバーを動かし、Claude Codeから直接つなぐための最小構成です。Mac側にインストールするのはadbだけで、追加のサーバーやPython環境は要りません。
 
 ```
